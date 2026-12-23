@@ -18,4 +18,6 @@ Say you’re launching a new feature. Engineering plans the sprint, marketing tr
 - Run the free Community Edition with unlimited users under the source-available nogy Community License. Prefer managed hosting? [Explore the plans](https://www.nogy.app/#pricing).
 - [Connect your AI assistant over MCP](https://github.com/nogylabs/nogy/blob/main/docs/mcp.md) and add the [nogy skill](https://github.com/nogylabs/skills). Try asking, “What’s blocking this release?” Your assistant works with the same permissions you have.
 
+For commercial licensing enquiries, email [licensing@nogylabs.com](mailto:licensing@nogylabs.com).
+
 [Get in touch](https://www.nogy.app/#early-access) · [Release notes](https://github.com/nogylabs/nogy/blob/main/CHANGELOG.md)
