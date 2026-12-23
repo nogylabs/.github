@@ -10,7 +10,12 @@ We build [Nogy](https://www.nogy.app/), a self-hosted workspace where teams and 
 
 **[Install Nogy Community Edition with Docker Compose →](https://github.com/nogylabs/nogy#quick-start)** · [Try the demo](https://demo.nogy.cloud/)
 
-[<img src="https://img.youtube.com/vi/e4GDUwX4BxQ/maxresdefault.jpg" width="400" alt="Nogy quick tour"><br>**▶ Watch the Nogy overview on YouTube**](https://www.youtube.com/watch?v=e4GDUwX4BxQ&list=PLXbg3zXxPHWs&index=5)
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=e4GDUwX4BxQ&amp;list=PLXbg3zXxPHWs&amp;index=5">
+    <img src="https://img.youtube.com/vi/e4GDUwX4BxQ/maxresdefault.jpg" width="400" alt="Nogy quick tour"><br>
+    <strong>▶ Watch the Nogy overview on YouTube</strong>
+  </a>
+</p>
 
 The [Nogy installer](https://github.com/nogylabs/nogy) downloads prebuilt images for the complete Community Edition. Developers can also [build individual components from source](https://github.com/nogylabs/nogy#build-from-source).
 
