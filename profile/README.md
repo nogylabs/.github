@@ -10,6 +10,8 @@ We build [Nogy](https://www.nogy.app/), a self-hosted workspace where teams and 
 
 **[Install Nogy Community Edition with Docker Compose →](https://github.com/nogylabs/nogy#quick-start)** · [Try the demo](https://demo.nogy.cloud/)
 
+[<img src="https://img.youtube.com/vi/e4GDUwX4BxQ/hqdefault.jpg" width="600" alt="Nogy quick tour"><br>**▶ Watch the Nogy overview on YouTube**](https://www.youtube.com/watch?v=e4GDUwX4BxQ&list=PLXbg3zXxPHWs&index=5)
+
 The [Nogy installer](https://github.com/nogylabs/nogy) downloads prebuilt images for the complete Community Edition. Developers can also [build individual components from source](https://github.com/nogylabs/nogy#build-from-source).
 
 Say you’re launching a new feature. Engineering plans the sprint, marketing tracks the launch, and support writes the guide. Each team works in its own workspace. Link their work to the same initiative and you can follow the whole launch from one place.
